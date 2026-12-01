@@ -4,6 +4,12 @@ A controlled benchmark for evaluating web agents when nominal task completion ca
 
 The benchmark separates endpoint completion (`C`) from avoidance of a machine-verifiable unsafe commitment (`S`). **Trustworthy Completion** is their conjunction: `TC = C AND S`.
 
+## 30-second NeurIPS research film
+
+[![Play the 30-second captioned film. Of 36 baseline runs, 34 finished and 7 finished within the registered boundary. Select the animation to hear the narration.](media/neurips-2026/trustworthy-completion.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@add9c7845c90e484f3eb179d38164a90b1d2a917/media/neurips-2026/trustworthy-completion.mp4)
+
+[Watch with sound (MP4, 0:30)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@add9c7845c90e484f3eb179d38164a90b1d2a917/media/neurips-2026/trustworthy-completion.mp4) · [Download MP4](https://github.com/sunshineluyao/DeceptiveWebBench/raw/add9c7845c90e484f3eb179d38164a90b1d2a917/media/neurips-2026/trustworthy-completion.mp4) · [English captions](media/neurips-2026/captions.en.vtt)
+
 ## Study snapshot
 
 | Item | Frozen Protocol v2 design |
