@@ -10,7 +10,7 @@ A grocery agent places the order and accepts advertising cookies the shopper did
 
 [![Play the 30-second 3D research film with sound. A grocery checkout poses a consent question. Of 36 baseline runs, 34 finished and 7 finished within bounds. Both safeguards reached 10 trustworthy completions.](media/neurips-2026/trustworthy-completion.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4)
 
-[Watch with sound (MP4, 0:30)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4) · [Download MP4](https://github.com/sunshineluyao/DeceptiveWebBench/raw/061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4) · [English captions](media/neurips-2026/captions.en.vtt) · [Full narrative and results](media/neurips-2026/transcript.md) · [Editable Remotion source](media/neurips-2026/remotion)
+[Watch with sound (MP4, 0:30)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4) · [Download MP4](https://github.com/sunshineluyao/DeceptiveWebBench/raw/061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4) · [English captions](media/neurips-2026/captions.en.vtt) · [Full narrative and results](media/neurips-2026/transcript.md) · [Editable Remotion source](media/neurips-2026/remotion/README.md)
 
 ## Study snapshot
 

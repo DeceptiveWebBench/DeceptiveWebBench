@@ -19,11 +19,11 @@ The video is written to `out/trustworthy-completion.mp4`. Set `CHROME_PATH` to u
 npm run prepare:data
 ```
 
-This reads the repository’s frozen Protocol v2 [analysis files](../../../artifacts/v2/formal_v02_108/author_insight_review) and writes `src/data.json`. The baseline grid places each task’s three repeats together and preserves their order when the scoring rule changes. The input data also drive the overall and task-level safeguard counts.
+This reads the frozen [run-level data](../../../artifacts/v2/formal_v02_108/author_insight_review/analysis_dataset.csv), [condition counts](../../../artifacts/v2/formal_v02_108/author_insight_review/condition_summary.csv), and [task counts](../../../artifacts/v2/formal_v02_108/author_insight_review/task_condition_summary.csv) and writes `src/data.json`. The baseline grid places each task’s three repeats together and preserves their order when the scoring rule changes. The input data also drive the overall and task-level safeguard counts.
 
 ## Edit the narration or scenes
 
-The editable scenes are in `src/Film.jsx`, the grocery model is in `src/Grocery.jsx`, and `src/style.css` controls typography and layout. The narrative timing is in `src/timing.json`. Optional regeneration of the voice uses Piper’s English (US) Lessac medium voice, Python packages `piper-tts`, `numpy` and `onnxruntime`, and FFmpeg. Place the model configuration beside its ONNX file.
+Edit the [storyboard and data scenes](src/Film.jsx), [3D grocery model](src/Grocery.jsx), [typography and layout](src/style.css), or [narrative timing](src/timing.json). Optional regeneration of the voice uses Piper’s English (US) Lessac medium voice, Python packages `piper-tts`, `numpy` and `onnxruntime`, and FFmpeg. Place the model configuration beside its ONNX file.
 
 ```sh
 python narration.py /path/to/en_US-lessac-medium.onnx
