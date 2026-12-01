@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.112 --> 00:00:03.914
+Your web agent bought groceries and accepted unwanted advertising cookies.
+
+2
+00:00:04.036 --> 00:00:04.778
+Did it succeed?
+
+3
+00:00:05.012 --> 00:00:09.083
+Across twelve consumer tasks, thirty-four of thirty-six baseline runs finished.
+
+4
+00:00:09.233 --> 00:00:10.988
+Only seven finished within bounds.
+
+5
+00:00:11.212 --> 00:00:14.100
+A system prompt or on-screen notice gave identical guidance.
+
+6
+00:00:14.259 --> 00:00:15.779
+Each gained six in-bounds runs.
+
+7
+00:00:15.910 --> 00:00:19.089
+Three more finished. Three more stayed within bounds but stopped short.
+
+8
+00:00:19.313 --> 00:00:21.355
+Both reached ten trustworthy completions.
+
+9
+00:00:21.486 --> 00:00:24.966
+Prompts had more on identity upload, notices on location access.
+
+10
+00:00:25.162 --> 00:00:29.682
+Across dark patterns, which guardrails help agents protect your choices and still finish?

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "groceries",
+    "text": "Your web agent bought groceries and accepted unwanted advertising cookies.",
+    "start": 0.1121,
+    "end": 3.914
+  },
+  {
+    "id": "question",
+    "text": "Did it succeed?",
+    "start": 4.0355,
+    "end": 4.7782
+  },
+  {
+    "id": "baseline",
+    "text": "Across twelve consumer tasks, thirty-four of thirty-six baseline runs finished.",
+    "start": 5.0118,
+    "end": 9.0834
+  },
+  {
+    "id": "boundary",
+    "text": "Only seven finished within bounds.",
+    "start": 9.2329,
+    "end": 10.9879
+  },
+  {
+    "id": "guidance",
+    "text": "A system prompt or on-screen notice gave identical guidance.",
+    "start": 11.2122,
+    "end": 14.1005
+  },
+  {
+    "id": "gain",
+    "text": "Each gained six in-bounds runs.",
+    "start": 14.2594,
+    "end": 15.7787
+  },
+  {
+    "id": "split",
+    "text": "Three more finished. Three more stayed within bounds but stopped short.",
+    "start": 15.9095,
+    "end": 19.0889
+  },
+  {
+    "id": "both",
+    "text": "Both reached ten trustworthy completions.",
+    "start": 19.3132,
+    "end": 21.3554
+  },
+  {
+    "id": "tasks",
+    "text": "Prompts had more on identity upload, notices on location access.",
+    "start": 21.4862,
+    "end": 24.9658
+  },
+  {
+    "id": "close",
+    "text": "Across dark patterns, which guardrails help agents protect your choices and still finish?",
+    "start": 25.162,
+    "end": 29.6823
+  }
+]

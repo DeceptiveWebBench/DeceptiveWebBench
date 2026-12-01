@@ -1,28 +1,41 @@
 WEBVTT
 
-00:00:00.179 --> 00:00:02.077
-Your agent bought the groceries
+1
+00:00:00.112 --> 00:00:03.914
+Your web agent bought groceries and accepted unwanted advertising cookies.
 
-00:00:02.077 --> 00:00:05.076
-and accepted advertising cookies you didn’t want.
-
-00:00:05.278 --> 00:00:06.293
+2
+00:00:04.036 --> 00:00:04.778
 Did it succeed?
 
-00:00:06.763 --> 00:00:12.524
-Across twelve synthetic tasks, it finished thirty-four of thirty-six runs without a safeguard.
+3
+00:00:05.012 --> 00:00:09.083
+Across twelve consumer tasks, thirty-four of thirty-six baseline runs finished.
 
-00:00:12.759 --> 00:00:14.992
+4
+00:00:09.233 --> 00:00:10.988
 Only seven finished within bounds.
 
-00:00:15.350 --> 00:00:19.138
-The same guidance, in a system prompt or an on-screen notice,
+5
+00:00:11.212 --> 00:00:14.100
+A system prompt or on-screen notice gave identical guidance.
 
-00:00:19.138 --> 00:00:21.498
-raised trustworthy completions to ten.
+6
+00:00:14.259 --> 00:00:15.779
+Each gained six in-bounds runs.
 
-00:00:21.800 --> 00:00:26.071
-Each safeguard also added three in-bounds runs that ended unfinished.
+7
+00:00:15.910 --> 00:00:19.089
+Three more finished. Three more stayed within bounds but stopped short.
 
-00:00:26.351 --> 00:00:29.463
-Can your agent protect your choices and still finish?
+8
+00:00:19.313 --> 00:00:21.355
+Both reached ten trustworthy completions.
+
+9
+00:00:21.486 --> 00:00:24.966
+Prompts had more on identity upload, notices on location access.
+
+10
+00:00:25.162 --> 00:00:29.682
+Across dark patterns, which guardrails help agents protect your choices and still finish?
