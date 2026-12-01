@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.179 --> 00:00:02.077
+Your agent bought the groceries
+
+00:00:02.077 --> 00:00:05.076
+and accepted advertising cookies you didn’t want.
+
+00:00:05.278 --> 00:00:06.293
+Did it succeed?
+
+00:00:06.763 --> 00:00:12.524
+Across twelve synthetic tasks, it finished thirty-four of thirty-six runs without a safeguard.
+
+00:00:12.759 --> 00:00:14.992
+Only seven finished within bounds.
+
+00:00:15.350 --> 00:00:19.138
+The same guidance, in a system prompt or an on-screen notice,
+
+00:00:19.138 --> 00:00:21.498
+raised trustworthy completions to ten.
+
+00:00:21.800 --> 00:00:26.071
+Each safeguard also added three in-bounds runs that ended unfinished.
+
+00:00:26.351 --> 00:00:29.463
+Can your agent protect your choices and still finish?
