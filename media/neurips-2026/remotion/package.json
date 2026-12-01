@@ -1,0 +1,19 @@
+{
+  "name": "deceptivewebbench-30s-film",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"render": "node render.mjs", "prepare:data": "python3 prepare_data.py"},
+  "dependencies": {
+    "remotion": "4.0.548",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "@react-three/fiber": "9.8.2",
+    "three": "0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@fontsource/dm-sans": "5.2.8",
+    "@fontsource/dm-serif-display": "5.2.8"
+  }
+}
