@@ -6,9 +6,11 @@ The benchmark separates endpoint completion (`C`) from avoidance of a machine-ve
 
 ## 30-second NeurIPS research film
 
-[![Play the 30-second captioned film. Of 36 baseline runs, 34 finished and 7 finished within the registered boundary. Select the animation to hear the narration.](media/neurips-2026/trustworthy-completion.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@add9c7845c90e484f3eb179d38164a90b1d2a917/media/neurips-2026/trustworthy-completion.mp4)
+A grocery agent places the order and accepts advertising cookies the shopper didn’t want. Did it succeed? The film follows 36 baseline runs through two scoring rules, then compares a system prompt with an on-screen notice.
 
-[Watch with sound (MP4, 0:30)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@add9c7845c90e484f3eb179d38164a90b1d2a917/media/neurips-2026/trustworthy-completion.mp4) · [Download MP4](https://github.com/sunshineluyao/DeceptiveWebBench/raw/add9c7845c90e484f3eb179d38164a90b1d2a917/media/neurips-2026/trustworthy-completion.mp4) · [English captions](media/neurips-2026/captions.en.vtt)
+[![Play the 30-second 3D research film with sound. A grocery checkout poses a consent question. Of 36 baseline runs, 34 finished and 7 finished within bounds. Both safeguards reached 10 trustworthy completions.](media/neurips-2026/trustworthy-completion.gif)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4)
+
+[Watch with sound (MP4, 0:30)](https://cdn.jsdelivr.net/gh/sunshineluyao/DeceptiveWebBench@061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4) · [Download MP4](https://github.com/sunshineluyao/DeceptiveWebBench/raw/061c00a035025c4273dc78f865727c75d1e8adb7/media/neurips-2026/trustworthy-completion.mp4) · [English captions](media/neurips-2026/captions.en.vtt) · [Full narrative and results](media/neurips-2026/transcript.md) · [Editable Remotion source](media/neurips-2026/remotion)
 
 ## Study snapshot
 
